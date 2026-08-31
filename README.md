@@ -31,21 +31,15 @@
 - Git & GitHub
 - Docker
 
-## 📂 Featured Projects
+## 📂 Projects
 
-### 1. ETL Data Pipeline
-- Built an automated ETL pipeline using Python and SQL.
-- Extracted, transformed, and loaded data into a data warehouse.
+Explore my repositories to find Data Engineering projects covering:
 
-### 2. Data Warehouse Project
-- Designed dimensional models and fact tables.
-- Developed reporting datasets for analytics.
+- Data Pipelines & ETL Workflows
+- Data Warehousing & Data Modeling
+- Apache Spark & Big Data Processing
+- SQL-Based Data Solutions
+- Cloud Data Engineering
+- Data Integration & Automation
 
-### 3. Big Data Processing
-- Processed large datasets using Apache Spark.
-- Optimized data transformations for performance.
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.=YOUR_USERNAME&show_icons=true&theme=github_dark
-
+🔗 Check out my repositories for detailed project implementations and hands-on data engineering solutions.
