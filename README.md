@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi 👋, I'm Radhika
 
-<!--
-**Radhikaks-23/Radhikaks-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Data Engineer passionate about building scalable data solutions and transforming raw data into meaningful insights.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- 💡 Interested in Data Engineering and Big Data Technologies
+- 🔭 Working on ETL Pipelines , Cloud Platforms and Data Warehousing projects
+- 🌱 Learning Apache Spark, Airflow, and DBT
+- 📊 Experienced in processing, transforming, and analyzing data
+- 🎯 Goal: Build reliable and efficient data systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+### Languages
+- Python
+- SQL
+
+### Data Engineering
+- Apache Spark
+- Apache Airflow
+- Pyspark
+- ETL Development
+
+### Databases
+- Oracle
+- Mysql
+- Azure SQL
+
+### Cloud & Tools
+- Azure
+- Git & GitHub
+- Docker
+
+## 📂 Featured Projects
+
+### 1. ETL Data Pipeline
+- Built an automated ETL pipeline using Python and SQL.
+- Extracted, transformed, and loaded data into a data warehouse.
+
+### 2. Data Warehouse Project
+- Designed dimensional models and fact tables.
+- Developed reporting datasets for analytics.
+
+### 3. Big Data Processing
+- Processed large datasets using Apache Spark.
+- Optimized data transformations for performance.
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.=YOUR_USERNAME&show_icons=true&theme=github_dark
+
